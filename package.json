@@ -1,0 +1,27 @@
+{
+  "name": "terminal-bot",
+  "version": "1.0.0",
+  "description": "Control Claude Code or any terminal via Telegram",
+  "main": "bot.js",
+  "bin": {
+    "terminal-bot": "./bot.js"
+  },
+  "scripts": {
+    "start": "node bot.js",
+    "session": "./start-session.sh"
+  },
+  "keywords": [
+    "telegram",
+    "claude",
+    "terminal",
+    "tmux",
+    "cli",
+    "remote"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^17.3.1",
+    "node-telegram-bot-api": "^0.67.0"
+  }
+}
